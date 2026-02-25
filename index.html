@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hoạt động ngoại khóa - THPT Krông Bông</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Progress bar nhỏ trên đầu trang -->
+  <div class="progress" id="progress"></div>
+
+  <!-- Header / Hero -->
+  <header class="hero" id="top">
+    <div class="hero-bg"></div>
+
+    <nav class="nav" id="nav">
+      <a class="brand" href="#top" aria-label="Về đầu trang">
+        <div class="brand-mark">KB</div>
+        <div class="brand-text">
+          <div class="brand-title">THPT Krông Bông</div>
+          <div class="brand-sub">Hoạt động ngoại khóa</div>
+        </div>
+      </a>
+
+      <div class="menu" id="menu">
+        <a href="index.html" class="active">Trang chủ</a>
+        <a href="vannghe.html">Văn nghệ</a>
+        <a href="thethao.html">Thể thao</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#gallery">Hình ảnh</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Mở menu" aria-expanded="false">
+        ☰
+      </button>
+    </nav>
+
+    <div class="hero-content container">
+      <div class="badge">Năm học 2025–2026</div>
+      <h1>HOẠT ĐỘNG NGOẠI KHÓA</h1>
+      <p>
+        Nơi học sinh tỏa sáng qua văn nghệ, thể thao, kỹ năng sống và tinh thần đoàn kết.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#about" class="btn primary">Khám phá</a>
+        <a href="#gallery" class="btn ghost">Xem hình ảnh</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num">2025–2026</div>
+          <div class="stat-label">Năm học</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">12A4</div>
+          <div class="stat-label">Lớp thực hiện</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">Năng động</div>
+          <div class="stat-label">Tinh thần</div>
+        </div>
+      </div>
+    </div>
+
+    <a class="scroll-indicator" href="#about" aria-label="Cuộn xuống">⌄</a>
+  </header>
+
+  <main class="container">
+    <!-- Giới thiệu -->
+    <section id="about" class="section card">
+      <div class="section-header">
+        <h2>Giới thiệu chung</h2>
+        <span class="pill">THPT Krông Bông</span>
+      </div>
+
+      <p class="lead">
+        Hoạt động ngoại khóa tại trường THPT Krông Bông giúp học sinh phát triển toàn diện
+        về trí tuệ, thể chất và kỹ năng sống. Các chương trình được tổ chức thường xuyên
+        nhằm tạo môi trường học tập năng động, sáng tạo và đoàn kết.
+      </p>
+
+      <div class="highlights">
+        <div class="highlight">
+          <div class="icon">🎭</div>
+          <div>
+            <h3>Văn nghệ</h3>
+            <p>Biểu diễn, sáng tạo, tự tin trước đám đông.</p>
+          </div>
+        </div>
+
+        <div class="highlight">
+          <div class="icon">🏆</div>
+          <div>
+            <h3>Thể thao</h3>
+            <p>Rèn sức khỏe, tinh thần đồng đội và ý chí.</p>
+          </div>
+        </div>
+
+        <div class="highlight">
+          <div class="icon">🤝</div>
+          <div>
+            <h3>Kỹ năng</h3>
+            <p>Kỹ năng sống, giao tiếp, tổ chức hoạt động.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section">
+      <div class="section-header">
+        <h2>Hình ảnh hoạt động</h2>
+        <span class="pill">Khoảnh khắc đáng nhớ</span>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Chèn ảnh của bạn ở đây -->
+        <figure class="img-card">
+          <img src="anh1.jpg" alt="Hoạt động 1"
+     style="width:300px;border:3px solid red;background:#fff;" />
+          <figcaption>
+            <span>Hoạt động 1</span>
+            <small>Niềm vui & gắn kết</small>
+          </figcaption>
+        </figure>
+
+        <figure class="img-card">
+          <img src="anh2.jpg" alt="Hoạt động 2" loading="lazy" />
+          <figcaption>
+            <span>Hoạt động 2</span>
+            <small>Năng lượng tuổi trẻ</small>
+          </figcaption>
+        </figure>
+
+        <figure class="img-card">
+          <img src="anh3.jpg" alt="Hoạt động 3" loading="lazy" />
+          <figcaption>
+            <span>Hoạt động 3</span>
+            <small>Học hỏi & trưởng thành</small>
+          </figcaption>
+        </figure>
+        <!-- Hết khu vực chèn ảnh -->
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta card">
+      <div>
+        <h2>Tham gia để trưởng thành hơn mỗi ngày</h2>
+        <p>Mỗi hoạt động là một kỷ niệm. Mỗi trải nghiệm là một bước tiến.</p>
+      </div>
+      <a href="#top" class="btn primary">Về đầu trang</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>
+      Nhóm thực hiện: Ánh Nguyệt, Uyên Nhi, Hương Nhi, Quỳnh Như | Lớp: 12A4 | Năm học: 2025–2026
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
